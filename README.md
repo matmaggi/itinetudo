@@ -16,7 +16,8 @@ Planejador de viagens que funciona no navegador. Informe o destino, escolha os l
 - Roteiro dividido por distância, horário de funcionamento e período do dia
 - Trajetos a pé, de carro ou de transporte público
 - Otimização da viagem inteira ou de um único dia
-- Lugares fixos em um dia, notas e tempo de visita
+- Lugares adicionados por nome, endereço ou lista, com conferência no mapa
+- Lugares fixos em um dia, nomes personalizados, notas e tempo de visita
 - Pausas para almoço e jantar, com sugestões de restaurantes por perto
 - Hotel ou outro endereço como ponto de saída e de chegada
 - Tema claro e escuro, no computador e no celular
@@ -32,6 +33,6 @@ HTML, CSS e JavaScript puros, em um único arquivo, com [Leaflet](https://leafle
 - **Lugares e textos:** Wikipédia, Wikivoyage, Wikidata e © colaboradores do [OpenStreetMap](https://www.openstreetmap.org/copyright)
 - **Fotos:** Wikimedia Commons, com a licença de cada autor
 - **Mapas:** Esri
-- **Busca e rotas:** Open-Meteo, Nominatim, Overpass, OSRM e Transitous
+- **Busca e rotas:** Open-Meteo, Photon, Overpass, OSRM e Transitous
 
 Horários, preços e tempos de trajeto são estimativas. Confirme antes de ir.
