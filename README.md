@@ -2,7 +2,7 @@
 
 Planejador de viagens que roda inteiro no navegador. Você informa o destino, escolhe os lugares pelas fotos e recebe um roteiro dia a dia, com horários, mapa e deslocamentos.
 
-**[Abrir o Itinetudo](https://SEU-USUARIO.github.io/itinetudo/)**
+**[Abrir o Itinetudo](https://matmaggi.github.io/itinetudo/)**
 
 É um único arquivo HTML: não tem servidor, cadastro nem instalação.
 
