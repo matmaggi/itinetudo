@@ -14,25 +14,27 @@ Planejador de viagens que funciona no navegador. Informe o destino, escolha os l
 ## Recursos
 
 - Roteiro dividido por distância, horário de funcionamento e período do dia
+- Várias cidades na mesma viagem, com datas que se ajustam juntas
 - Trajetos a pé, de carro ou de transporte público
-- Otimização da viagem inteira ou de um único dia
+- Horários marcados para ingressos e reservas, e lugares fixos em um dia
 - Lugares adicionados por nome, endereço ou lista, com conferência no mapa
-- Lugares fixos em um dia, nomes personalizados, notas e tempo de visita
 - Pausas para almoço e jantar, com sugestões de restaurantes por perto
-- Hotel ou outro endereço como ponto de saída e de chegada
-- Tema claro e escuro, no computador e no celular
+- Previsão do tempo nos próximos dias e resumo de gastos
+- Roteiro compartilhado por link, em PDF ou no calendário
+- Funciona sem internet depois da primeira visita e pode ser instalado no celular
 
-As viagens ficam salvas no seu próprio navegador, sem cadastro.
+As viagens ficam salvas no seu próprio navegador, sem cadastro. O link compartilhado leva o roteiro dentro dele e não passa por nenhum servidor do projeto.
 
 ## Tecnologia
 
-HTML, CSS e JavaScript puros, em um único arquivo, com [Leaflet](https://leafletjs.com/) para os mapas.
+HTML, CSS e JavaScript puros, sem etapa de compilação, com [Leaflet](https://leafletjs.com/) para os mapas. O aplicativo inteiro está no `index.html`; o `sw.js` cuida do uso sem internet.
 
 ## Créditos
 
 - **Lugares e textos:** Wikipédia, Wikivoyage, Wikidata e © colaboradores do [OpenStreetMap](https://www.openstreetmap.org/copyright)
 - **Fotos:** Wikimedia Commons, com a licença de cada autor
 - **Mapas:** Esri
-- **Busca e rotas:** Open-Meteo, Photon, Overpass, OSRM e Transitous
+- **Fonte:** Outfit, licença OFL
+- **Busca, clima e rotas:** Open-Meteo, Photon, Overpass, OSRM e Transitous
 
 Horários, preços e tempos de trajeto são estimativas. Confirme antes de ir.
